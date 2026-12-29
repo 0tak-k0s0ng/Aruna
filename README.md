@@ -179,7 +179,45 @@ VITE_API_BASE_URL=http://localhost:8080
 
 ## 6. Getting Started
 
-### Langkah 1 — Kloning Repositori
+### Menjalankan dengan Docker (Recommended)
+
+Cara tercepat untuk menjalankan **backend** dan **frontend** secara bersamaan tanpa perlu menginstal Go maupun Node.js di host. Layanan eksternal (**Supabase PostgreSQL, Firebase Auth/Firestore, Resend, dan Gemini API**) tetap berjalan di luar container dan terhubung melalui environment variable.
+
+1. **Clone repositori**
+   ```bash
+   git clone https://github.com/0tak-k0s0ng/Aruna.git
+   cd Aruna
+   ```
+
+2. **Siapkan file `.env` untuk backend dan frontend (Docker Compose)**
+   ```bash
+   # Backend runtime env
+   cp GDGoC_BE/.env.example GDGoC_BE/.env
+
+   # Frontend build-time env (dibaca oleh docker-compose.yml)
+   cp .env.example .env
+   ```
+   Lengkapi nilai di `GDGoC_BE/.env` (termasuk `DATABASE_URL`, `FIREBASE_*`, `RESEND_*`, dan `GEMINI_API_KEY`) serta variabel `VITE_*` di `.env` root.  
+   Jika menggunakan file JSON service account lokal, letakkan di `GDGoC_BE/secrets/firebase-service-account.json` (otomatis di-mount *read-only* oleh Compose dan **tidak pernah masuk ke Docker image**).
+
+3. **Bangun dan jalankan semua service**
+   ```bash
+   docker compose up --build
+   ```
+
+4. **Akses aplikasi**
+   - **Frontend (Web App):** `http://localhost:3000`
+   - **Backend (REST API):** `http://localhost:8080`
+   - **Health Check:** `http://localhost:8080/health`
+
+> [!IMPORTANT]
+> Variabel **`VITE_*`** disuntikkan oleh Vite saat **build time** (bukan *runtime*). Jika Anda mengubah `VITE_API_BASE_URL` atau kredensial `VITE_FIREBASE_*` di `.env`, jalankan ulang **`docker compose up --build`** agar perubahan masuk ke bundle frontend.
+
+---
+
+### Menjalankan Tanpa Docker (Manual / Lokal)
+
+#### Langkah 1 — Kloning Repositori
 
 Jika mengkloning langsung dari repositori terpisah:
 
