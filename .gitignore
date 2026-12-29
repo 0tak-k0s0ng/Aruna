@@ -1,0 +1,68 @@
+# Environment variables & secrets (JANGAN commit ke repositori publik)
+.env
+.env.*
+!.env.example
+secrets/
+*serviceAccount*.json
+*service-account*.json
+*firebase-adminsdk*.json
+.firebase/
+*.pem
+*.key
+*.p12
+
+# Supabase CLI local temp state
+**/supabase/.temp/
+**/supabase/.branches/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build artifacts & binaries
+dist/
+dist-ssr/
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace
+go.work
+go.work.sum
+
+# Nested legacy git folder (not part of monorepo source)
+GDGoC_FE/GDG-IPB/
+
+# Logs & temporary files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+tmp/
+*.local
+
+# IDE & editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*.sw?
+*~
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
