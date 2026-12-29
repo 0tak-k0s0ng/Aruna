@@ -11,7 +11,7 @@
 [![Firebase](https://img.shields.io/badge/Firebase-Auth%20%26%20Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://firebase.google.com/)
 [![Gemini](https://img.shields.io/badge/Google-Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)](https://ai.google.dev/)
 
-[**Live Demo**](https://ISI_URL_DEMO_FRONTEND) · [**API Health**](https://ISI_URL_API_BACKEND/health) · [**Backend Repo**](https://github.com/icalxxz/aruna) · [**Frontend Repo**](https://github.com/Nartzero/Aruna_FE)
+[**Live Demo**](https://www.arunaid.web.id/) · [**API Health**](https://api.arunaid.web.id/health) · [**Backend Repo**](https://github.com/icalxxz/aruna) · [**Frontend Repo**](https://github.com/Nartzero/Aruna_FE)
 
 > [!NOTE]
 > *Nama produk publik pada dokumen ini adalah **Anara**. Di dalam kode sumber internal, beberapa direktori, aset, dan repositori masih menggunakan alias pengembangan **aruna.org** (`GDGoC_BE` dan `GDGoC_FE`).*
@@ -30,19 +30,18 @@ Seluruh kalkulasi finansial dihitung secara deterministik pada sisi server dan b
 
 | Komponen | Tautan | Status |
 | :--- | :--- | :--- |
-| **Live Demo (Frontend)** | `[ISI_URL_DEMO_FRONTEND]` | Perlu diisi sebelum publish |
-| **Live API (Backend)** | `[ISI_URL_API_BACKEND]` | Perlu diisi sebelum publish |
+| **Live Demo (Frontend)** | `https://www.arunaid.web.id/` | Perlu diisi sebelum publish |
+| **Live API (Backend)** | `https://api.arunaid.web.id/health` | Perlu diisi sebelum publish |
 | **Repositori Backend** | [`github.com/icalxxz/aruna`](https://github.com/icalxxz/aruna) | Tersedia |
 | **Repositori Frontend** | [`github.com/Nartzero/Aruna_FE`](https://github.com/Nartzero/Aruna_FE) | Tersedia |
 | **Video Demo / Pitch Deck** | `[ISI_URL_VIDEO_ATAU_DECK]` | Opsional / jika ada |
 
 ### Tim & Kontributor
 
-| Nama / Handle | Peran | Tanggung Jawab Utama |
-| :--- | :--- | :--- |
-| **Faishal Candra Adilah** (`@icalxxz`) | Backend & Architecture | `[Konfirmasi peran lengkap — arsitektur Go API, Supabase Ledger, Firebase Auth/Firestore, AI Pipeline]` |
-| **Nartzero** (`@Nartzero`) | Frontend & UI/UX | `[ISI_NAMA_LENGKAP]` — `[Konfirmasi peran lengkap — React Dashboard, RBAC UI, integrasi API]` |
-| `[ISI_ANGGOTA_LAIN_JIKA_ADA]` | `[Peran]` | `[Tanggung jawab]` |
+| Nama Anggota / Peran | Tanggung Jawab Teknis Utama |
+| :--- | :--- |
+| **Muhammad Nauval Raihan & Faishal Candra Adilah**<br>*Full-Stack & AI Developer* | • Mengkoordinasi jalannya pengembangan aplikasi secara keseluruhan.<br>• Mengembangkan antarmuka pengguna (*frontend*) berbasis React dan Vite.<br>• Mengelola backend serta basis data Firebase dan PostgreSQL melalui Supabase untuk pencatatan transaksi, buku besar, dan pelaporan keuangan.<br>• Mengintegrasikan Gemini 2.5 Flash untuk modul AI Auditor dan Business Insight Agent.<br>• Melakukan pengujian fungsional (*testing*) dan proses *deployment* aplikasi ke Vercel. |
+| **Muhammad Ar Raafi Fadhlil Iskandar & Aditya Antariksa**<br>*System Analyst & Technical Writer* | • Merumuskan analisis masalah, kebutuhan pengguna, dan batasan ruang lingkup sistem.<br>• Merancang arsitektur sistem, alur kerja pengguna dan interaksi agen (*user & agent workflow*), serta skema basis data/ERD.<br>• Menyusun dokumentasi proposal teknis secara menyeluruh sesuai ketentuan format kompetisi.<br>• Melakukan pengecekan kualitas akhir (*quality control*) agar kesesuaian antara fitur aplikasi dan isi proposal terjaga. |
 
 ---
 
@@ -355,7 +354,9 @@ Proyek ini dilisensikan di bawah **MIT License**. Lihat berkas [LICENSE](./LICEN
 
 ### Ucapan Terima Kasih & Kredit
 - **Komunitas & Penyelenggara Event** — Terima kasih kepada `[ISI_NAMA_EVENT_ATAU_KOMUNITAS — mis. GDGoC IPB]` atas wadah kompetisi, bimbingan, dan proses peninjauan proyek.
-- **Tim Pengembang Anara** — Seluruh kontributor yang membangun backend, frontend, desain produk, dan pengujian.
+- **Tim Pengembang Anara**:
+  - **Muhammad Nauval Raihan & Faishal Candra Adilah** (*Full-Stack & AI Developer*) — koordinasi pengembangan, frontend React/Vite, backend & basis data Firebase/Supabase PostgreSQL, integrasi Gemini 2.5 Flash (AI Auditor & Business Insight Agent), *testing*, serta *deployment* ke Vercel.
+  - **Muhammad Ar Raafi Fadhlil Iskandar & Aditya Antariksa** (*System Analyst & Technical Writer*) — analisis masalah/kebutuhan/ruang lingkup, perancangan arsitektur sistem, *user & agent workflow*, skema basis data/ERD, penyusunan proposal teknis, dan *quality control*.
 - **Library & Layanan Pendukung**:
   - [Go](https://go.dev/) & [`jackc/pgx`](https://github.com/jackc/pgx) untuk API dan koneksi PostgreSQL berkinerja tinggi
   - [React](https://react.dev/), [Vite](https://vitejs.dev/), & [Oxlint](https://oxc.rs/) untuk antarmuka web modern
