@@ -1,0 +1,5 @@
+./doc.go
+./instrument.go
+./lifecycle.go
+./meter.go
+./registry.go

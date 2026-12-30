@@ -1,0 +1,2 @@
+./xds_credentials.pb.go
+./xds_credentials.pb.validate.go

@@ -1,0 +1,7 @@
+./cba.go
+./conn_pool.go
+./creds.go
+./http.go
+./s2a.go
+./settings.go
+./version.go

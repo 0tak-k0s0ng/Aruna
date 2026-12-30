@@ -1,0 +1,4 @@
+./hash.go
+./money.go
+./uuid.go
+./validator.go
