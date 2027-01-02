@@ -385,18 +385,45 @@ export function getAISettings(idToken) {
 
 export function updateAISettings({
   idToken,
+  provider,
+  model,
+  baseUrl,
+  apiKey,
   geminiApiKey,
   useCustomRules,
   questionnaire,
   customDescription,
 }) {
   const body = {}
+  if (provider !== undefined) body.provider = provider
+  if (model !== undefined) body.model = model
+  if (baseUrl !== undefined) body.base_url = baseUrl
+  if (apiKey !== undefined) body.api_key = apiKey
   if (geminiApiKey !== undefined) body.gemini_api_key = geminiApiKey
   if (useCustomRules !== undefined) body.use_custom_rules = Boolean(useCustomRules)
   if (questionnaire !== undefined) body.questionnaire = questionnaire
   if (customDescription !== undefined) body.custom_description = customDescription
   return requestJson('/api/v1/ai/settings', {
     method: 'PUT',
+    idToken,
+    body,
+  })
+}
+
+export function testAISettings({
+  idToken,
+  provider,
+  model,
+  baseUrl,
+  apiKey,
+}) {
+  const body = {}
+  if (provider !== undefined) body.provider = provider
+  if (model !== undefined) body.model = model
+  if (baseUrl !== undefined) body.base_url = baseUrl
+  if (apiKey !== undefined) body.api_key = apiKey
+  return requestJson('/api/v1/ai/settings/test', {
+    method: 'POST',
     idToken,
     body,
   })
