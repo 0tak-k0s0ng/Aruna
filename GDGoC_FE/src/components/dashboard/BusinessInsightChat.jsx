@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { askAIChat } from '../../services/apiService'
+import { getFriendlyErrorMessage } from '../../utils/friendlyMessages'
 import { formatMinorUnit } from '../../utils/money'
 import { getEffectiveRole } from '../../utils/rbac'
 import {
@@ -72,7 +73,9 @@ function formatFriendlyError(res) {
   if (res.status === 503) {
     return 'Layanan AI belum dikonfigurasi pada server saat ini.'
   }
-  return res.error || 'Terjadi kendala saat memproses pertanyaan AI. Silakan coba lagi.'
+  return getFriendlyErrorMessage(res, {
+    fallback: 'Terjadi kendala saat memproses pertanyaan AI. Silakan coba lagi.',
+  })
 }
 
 function StructuredAiCard({ narrativeText, data, rawJson }) {
